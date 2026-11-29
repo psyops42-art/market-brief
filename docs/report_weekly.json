@@ -1,27 +1,29 @@
 {
-  "slug": "weekly-2026-11-23",
+  "slug": "weekly-2026-11-30",
   "page": "weekly.html",
   "last_week": {
-    "mon": "2026-11-16",
-    "fri": "2026-11-20"
-  },
-  "this_week": {
     "mon": "2026-11-23",
     "fri": "2026-11-27"
+  },
+  "this_week": {
+    "mon": "2026-11-30",
+    "fri": "2026-12-04"
   },
   "unresolved": [],
   "stale": [],
   "delayed": [],
   "brief_issues": [
-    "헤드라인 3 날짜(11/22)가 지난주 범위(2026-11-16~2026-11-20) 밖"
+    "체크포인트 12/2의 요일(화)이 실제 요일과 다름",
+    "체크포인트 12/2의 요일(화)이 실제 요일과 다름",
+    "체크포인트 12/4의 요일(목)이 실제 요일과 다름"
   ],
   "og_ok": true,
   "og_error": "",
   "video": {
     "ok": true,
-    "file": "video/weekly-2026-11-23.mp4",
-    "poster": "video/weekly-2026-11-23.jpg",
-    "duration": 72.3,
+    "file": "video/weekly-2026-11-30.mp4",
+    "poster": "video/weekly-2026-11-30.jpg",
+    "duration": 66.9,
     "voice": "ko-KR-Chirp3-HD-Kore",
     "tts_error": "",
     "error": ""
