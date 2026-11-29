@@ -1,9 +1,9 @@
 {
-  "slug": "2026-11-27",
+  "slug": "2026-11-30",
   "page": "daily.html",
   "unresolved": [],
-  "news_status": "normal",
-  "cutoff": "2026-11-26",
+  "news_status": "partial",
+  "cutoff": "2026-11-27",
   "stale": [],
   "delayed": [],
   "collected": [
@@ -28,5 +28,7 @@
     "vix",
     "wti"
   ],
-  "brief_issues": []
+  "brief_issues": [
+    "헤드라인 2: 기사 보충 처리 — 헤드라인 2: 웹검색 결과에 없는 원문 URL"
+  ]
 }
