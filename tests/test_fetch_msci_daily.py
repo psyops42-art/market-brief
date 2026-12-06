@@ -28,7 +28,7 @@ class MsciDailyTests(unittest.TestCase):
             status = Path(folder) / "msci_status.json"
 
             def history(symbol, start, end):
-                if symbol == SERIES["MXEF"]:
+                if symbol == SERIES["MXWO"]:
                     return {"Close": FakeSeries([])}
                 return {"Close": FakeSeries(pairs)}
 
@@ -36,11 +36,11 @@ class MsciDailyTests(unittest.TestCase):
             run(cutoff, output, status, history)
             with output.open(newline="", encoding="utf-8") as handle:
                 rows = list(csv.DictReader(handle))
-            self.assertEqual(len(rows), 4)
+            self.assertEqual(len(rows), 2)
             self.assertEqual({r["date"] for r in rows}, {"2026-12-03", "2026-12-04"})
             self.assertEqual({r["close"] for r in rows if r["date"] == "2026-12-04"}, {"1078.05"})
             result = json.loads(status.read_text(encoding="utf-8"))
-            self.assertEqual(result["series"]["MXEF"]["state"], "missing")
+            self.assertEqual(result["series"]["MXWO"]["state"], "missing")
 
     def test_duplicate_date_is_reported_without_inventing_value(self):
         with tempfile.TemporaryDirectory() as folder:
