@@ -1,0 +1,43 @@
+name: MSCI 일별 지수 수집
+
+on:
+  schedule:
+    # 한국시간 화~토 11:00: 전날 미국 시장 마감 후 조회
+    - cron: "0 2 * * 2-6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-brief-publish
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: yfinance 설치
+        run: pip install --quiet "yfinance>=0.2.40"
+      - name: 일별 종가 조회
+        run: python fetch_msci_daily.py
+      - name: 날짜별 데이터 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/msci_daily.csv data/msci_status.json
+          if git diff --staged --quiet; then
+            echo "새 데이터 없음"
+            exit 0
+          fi
+          git commit -m "MSCI 일별 지수 갱신"
+          if ! git push; then
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}"
+            git push
+          fi
+
