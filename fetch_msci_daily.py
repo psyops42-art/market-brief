@@ -16,7 +16,6 @@ from pathlib import Path
 SERIES = {
     "MXWD": "^892400-USD-STRD",  # MSCI ACWI, USD price return
     "MXWO": "^990100-USD-STRD",  # MSCI World, USD price return
-    "MXEF": "^891800-USD-STRD",  # MSCI EM, USD price return
 }
 FIELDS = ("date", "index_id", "symbol", "close")
 KST = dt.timezone(dt.timedelta(hours=9))
