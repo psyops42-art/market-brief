@@ -1,9 +1,9 @@
 {
-  "slug": "2026-12-09",
+  "slug": "2026-12-10",
   "page": "daily.html",
   "unresolved": [],
   "news_status": "normal",
-  "cutoff": "2026-12-08",
+  "cutoff": "2026-12-09",
   "stale": [],
   "delayed": [],
   "collected": [
@@ -28,5 +28,7 @@
     "vix",
     "wti"
   ],
-  "brief_issues": []
+  "brief_issues": [
+    "정리문장 1이 47자로 김 (45자 제한)"
+  ]
 }
