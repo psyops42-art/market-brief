@@ -1,13 +1,13 @@
 {
-  "slug": "weekly-2026-12-07",
+  "slug": "weekly-2026-12-14",
   "page": "weekly.html",
   "last_week": {
-    "mon": "2026-11-30",
-    "fri": "2026-12-04"
-  },
-  "this_week": {
     "mon": "2026-12-07",
     "fri": "2026-12-11"
+  },
+  "this_week": {
+    "mon": "2026-12-14",
+    "fri": "2026-12-18"
   },
   "unresolved": [],
   "stale": [],
@@ -17,9 +17,9 @@
   "og_error": "",
   "video": {
     "ok": true,
-    "file": "video/weekly-2026-12-07.mp4",
-    "poster": "video/weekly-2026-12-07.jpg",
-    "duration": 71.4,
+    "file": "video/weekly-2026-12-14.mp4",
+    "poster": "video/weekly-2026-12-14.jpg",
+    "duration": 69.5,
     "voice": "ko-KR-Chirp3-HD-Kore",
     "tts_error": "",
     "error": ""
