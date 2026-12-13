@@ -1,9 +1,9 @@
 {
-  "slug": "2026-12-11",
+  "slug": "2026-12-14",
   "page": "daily.html",
   "unresolved": [],
   "news_status": "normal",
-  "cutoff": "2026-12-10",
+  "cutoff": "2026-12-11",
   "stale": [],
   "delayed": [],
   "collected": [
@@ -28,5 +28,7 @@
     "vix",
     "wti"
   ],
-  "brief_issues": []
+  "brief_issues": [
+    "정리문장 3이 46자로 김 (45자 제한)"
+  ]
 }
