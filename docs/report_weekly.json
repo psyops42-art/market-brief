@@ -1,25 +1,28 @@
 {
-  "slug": "weekly-2026-12-14",
+  "slug": "weekly-2026-12-21",
   "page": "weekly.html",
   "last_week": {
-    "mon": "2026-12-07",
-    "fri": "2026-12-11"
-  },
-  "this_week": {
     "mon": "2026-12-14",
     "fri": "2026-12-18"
+  },
+  "this_week": {
+    "mon": "2026-12-21",
+    "fri": "2026-12-25"
   },
   "unresolved": [],
   "stale": [],
   "delayed": [],
-  "brief_issues": [],
+  "brief_issues": [
+    "헤드라인 1 날짜(12/19)가 지난주 범위(2026-12-14~2026-12-18) 밖",
+    "헤드라인 3 날짜(12/19)가 지난주 범위(2026-12-14~2026-12-18) 밖"
+  ],
   "og_ok": true,
   "og_error": "",
   "video": {
     "ok": true,
-    "file": "video/weekly-2026-12-14.mp4",
-    "poster": "video/weekly-2026-12-14.jpg",
-    "duration": 69.5,
+    "file": "video/weekly-2026-12-21.mp4",
+    "poster": "video/weekly-2026-12-21.jpg",
+    "duration": 71.5,
     "voice": "ko-KR-Chirp3-HD-Kore",
     "tts_error": "",
     "error": ""
