@@ -1,13 +1,10 @@
 {
-  "slug": "2026-12-24",
+  "slug": "2026-12-25",
   "page": "daily.html",
   "unresolved": [],
   "news_status": "normal",
-  "cutoff": "2026-12-23",
-  "stale": [
-    "코스피(12/21)",
-    "상해종합(12/21)"
-  ],
+  "cutoff": "2026-12-24",
+  "stale": [],
   "delayed": [],
   "collected": [
     "brent",
