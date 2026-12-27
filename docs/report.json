@@ -1,10 +1,15 @@
 {
-  "slug": "2026-12-25",
+  "slug": "2026-12-28",
   "page": "daily.html",
   "unresolved": [],
-  "news_status": "normal",
-  "cutoff": "2026-12-24",
-  "stale": [],
+  "news_status": "partial",
+  "cutoff": "2026-12-25",
+  "stale": [
+    "달러인덱스 (pt)(12/24)",
+    "달러/원 (USD/KRW)(12/24)",
+    "국제금 ($/oz, 선물)(12/24)",
+    "유가 WTI ($/bbl, 선물)(12/24)"
+  ],
   "delayed": [],
   "collected": [
     "brent",
@@ -28,5 +33,7 @@
     "vix",
     "wti"
   ],
-  "brief_issues": []
+  "brief_issues": [
+    "헤드라인 1: 기사 보충 처리 — 헤드라인 1: 웹검색 결과에 없는 원문 URL"
+  ]
 }
