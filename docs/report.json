@@ -1,9 +1,9 @@
 {
-  "slug": "2026-12-29",
+  "slug": "2026-12-30",
   "page": "daily.html",
   "unresolved": [],
-  "news_status": "normal",
-  "cutoff": "2026-12-28",
+  "news_status": "partial",
+  "cutoff": "2026-12-29",
   "stale": [],
   "delayed": [],
   "collected": [
@@ -28,5 +28,10 @@
     "vix",
     "wti"
   ],
-  "brief_issues": []
+  "brief_issues": [
+    "헤드라인 1: 기사 보충 처리 — 항목 누락",
+    "헤드라인 2: 기사 보충 처리 — 항목 누락",
+    "헤드라인 3: 기사 보충 처리 — 항목 누락",
+    "국내 체크포인트: 기사 보충 처리 — 국내 체크포인트 누락 또는 형식 오류"
+  ]
 }
